@@ -48,3 +48,32 @@
 .brand-logo{display:block;width:84px;height:52px;object-fit:contain;flex:none}
 .brand{padding:0;min-width:0}
 @media(max-width:650px){.brand-logo{width:76px;height:48px}}
+
+
+/* Keep the complete brand mark visible while the page scrolls */
+.top{
+ position:sticky;
+ top:0;
+ z-index:40;
+ height:76px;
+ background:rgba(8,13,18,.97);
+ border-bottom:1px solid #26372e;
+ backdrop-filter:blur(14px);
+}
+.brand-logo{
+ width:72px;
+ height:72px;
+ object-fit:contain;
+}
+.brand{margin-left:2px}
+.menu{
+ position:fixed;
+ top:76px;
+ left:max(13px,calc((100vw - 1080px)/2 + 22px));
+ z-index:50;
+}
+@media(max-width:650px){
+ .top{height:68px}
+ .brand-logo{width:64px;height:64px}
+ .menu{top:68px;left:12px}
+}
