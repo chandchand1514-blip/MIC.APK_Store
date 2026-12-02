@@ -39,3 +39,7 @@
 @media(max-width:380px){
  .appgrid{grid-template-columns:1fr}
 }
+
+.brandmark{width:76px;height:42px;gap:2px}
+.brandmark svg{color:#9af15d;stroke-width:2.8}
+.brandmark b{font-size:10px;letter-spacing:1.2px}
