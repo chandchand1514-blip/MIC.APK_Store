@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aaff00"/><stop offset=".48" stop-color="#00ed16"/><stop offset="1" stop-color="#18ff56"/></linearGradient>
+ <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#dbe4f7"/><stop offset="1" stop-color="#8c9fc6"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="10" y="10" width="1234" height="1234" rx="115" fill="#02070d" stroke="url(#g)" stroke-width="18" filter="url(#glow)"/>
+<path d="M90 275 Q600 -80 1160 110 Q1210 330 1085 480 Q1110 185 790 145 Q500 95 295 280" fill="none" stroke="url(#g)" stroke-width="30" filter="url(#glow)"/>
+<path d="M70 730 Q240 570 410 620" fill="none" stroke="url(#g)" stroke-width="20"/>
+<path d="M720 680 Q980 420 1190 480" fill="none" stroke="url(#g)" stroke-width="20"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" text-anchor="middle">
+ <text x="330" y="660" font-size="470" fill="url(#s)" stroke="#fff" stroke-width="4">M</text>
+ <text x="930" y="660" font-size="470" fill="url(#s)" stroke="#fff" stroke-width="4">C</text>
+ <path d="M595 170h68v65h42l-76 86-76-86h42z" fill="url(#g)" stroke="#fff" stroke-width="3"/>
+ <path d="M560 330v42q0 20 20 20h130q20 0 20-20v-42" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round"/>
+ <rect x="565" y="425" width="160" height="235" fill="#02070d"/>
+ <text x="625" y="880" font-size="185" fill="url(#s)">APK</text>
+ <text x="945" y="880" font-size="185" fill="url(#g)">STORE</text>
+</g>
+<rect x="55" y="710" width="1144" height="220" rx="110" fill="none" stroke="url(#g)" stroke-width="16" filter="url(#glow)"/>
+<path d="M100 975H1154" stroke="url(#g)" stroke-width="10"/>
+<text x="627" y="1085" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="68" text-anchor="middle">Apps  •  Games  •  APK Downloads</text>
+</svg>
