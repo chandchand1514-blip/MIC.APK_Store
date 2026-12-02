@@ -77,3 +77,19 @@
  .brand-logo{width:64px;height:64px}
  .menu{top:68px;left:12px}
 }
+
+
+/* Refined compact MIC logo and paired download/share actions */
+.top{height:60px;position:sticky;top:0;z-index:40;padding-top:0;padding-bottom:0}
+.brand-logo{width:52px;height:52px;object-fit:contain;display:block;flex:none}
+.brand{margin-left:0;padding:0;min-width:0}
+.detail-actions{display:flex;align-items:stretch;gap:9px;margin:0 0 4px}
+.detail-actions .download{flex:1;min-width:0}
+.detail-actions .detail-share{width:86px;flex:none;margin:0;padding:10px 8px;display:flex;flex-direction:row;gap:6px;border-radius:11px}
+.detail-share span{font-size:12px;font-weight:700}
+@media(max-width:650px){
+ .top{height:56px}
+ .brand-logo{width:46px;height:46px}
+ .detail-actions{gap:8px}
+ .detail-actions .detail-share{width:78px}
+}
