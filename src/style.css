@@ -93,3 +93,20 @@
  .detail-actions{gap:8px}
  .detail-actions .detail-share{width:78px}
 }
+
+
+/* Final header sizing and navigation dismissal presentation */
+.brand-logo{width:42px;height:42px;object-fit:contain;}
+.top{height:54px;gap:10px;}
+.iconbtn{padding:6px;}
+.menu{max-height:calc(100vh - 76px);overflow-y:auto;}
+.detail-actions{display:flex;gap:8px;align-items:stretch;}
+.detail-actions .download{flex:1;}
+.detail-actions .detail-share{width:78px;flex:none;margin:0;}
+@media(max-width:650px){
+ .top{height:50px;gap:8px;}
+ .brand-logo{width:36px;height:36px;}
+ .iconbtn{padding:5px;}
+ .menu{top:50px;left:10px;}
+ .detail-actions .detail-share{width:72px;}
+}
