@@ -14,8 +14,8 @@
  <path d="M595 170h68v65h42l-76 86-76-86h42z" fill="url(#g)" stroke="#fff" stroke-width="3"/>
  <path d="M560 330v42q0 20 20 20h130q20 0 20-20v-42" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round"/>
  <rect x="565" y="425" width="160" height="235" fill="#02070d"/>
- <text x="625" y="880" font-size="185" fill="url(#s)">APK</text>
- <text x="945" y="880" font-size="185" fill="url(#g)">STORE</text>
+ <text x="390" y="880" font-size="165" fill="url(#s)">APK</text>
+ <text x="900" y="880" font-size="165" fill="url(#g)">STORE</text>
 </g>
 <rect x="55" y="710" width="1144" height="220" rx="110" fill="none" stroke="url(#g)" stroke-width="16" filter="url(#glow)"/>
 <path d="M100 975H1154" stroke="url(#g)" stroke-width="10"/>
