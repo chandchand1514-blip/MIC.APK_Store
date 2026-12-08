@@ -176,3 +176,16 @@
 .upload-panel h2{margin:10px 0 0;font:600 17px 'Space Grotesk'}
 .upload-panel .download{margin-top:15px}
 @media(max-width:430px){.upload-form{padding:15px}.upload-fields{grid-template-columns:1fr}}
+
+.screenshot-upload-group{display:grid;gap:10px;color:#c6d4cb;font-size:12px}
+.screenshot-upload-group> b{display:grid;gap:4px}
+.screenshot-upload-group small{font-size:10px;color:#91a69a;font-weight:500}
+.screenshot-upload-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.screenshot-picker{position:relative;min-height:112px;border:1px dashed #5c8247;border-radius:11px;background:#142019;display:grid;place-items:center;align-content:center;gap:7px;overflow:hidden;text-align:center;cursor:pointer;color:#a5ef78}
+.screenshot-picker span{font-size:25px}
+.screenshot-picker b{font-size:10px}
+.screenshot-picker input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.screenshot-picker img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.screenshot-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px}
+.screenshot-gallery img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid #30433a;background:#0b1314}
+@media(max-width:430px){.screenshot-upload-grid,.screenshot-gallery{gap:6px}.screenshot-picker{min-height:94px}.screenshot-picker b{font-size:9px}}
