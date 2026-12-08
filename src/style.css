@@ -156,3 +156,23 @@
 @media(max-width:650px){.profile-layer{padding:58px 10px 16px}.profile-view{width:100%}.profile-view .authcard{padding:24px 18px}}
 
 .profilebtn{position:relative;z-index:90}
+
+/* APK submission form */
+.upload-form{display:grid;gap:15px;padding:20px}
+.upload-form>label,.upload-fields label{display:grid;gap:7px;color:#c6d4cb;font-size:12px;font-weight:700}
+.upload-form input:not([type=file]),.upload-form select,.upload-form textarea{width:100%;min-width:0;border:1px solid #30433a;border-radius:10px;background:#0b1314;color:#eef6ef;padding:12px;font:inherit;font-size:13px;outline:none}
+.upload-form input:focus,.upload-form select:focus,.upload-form textarea:focus{border-color:#9af15d}
+.upload-form select option{background:#101a19;color:#fff}
+.upload-form textarea{resize:vertical}
+.upload-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.apk-picker{position:relative;display:grid!important;justify-items:center;gap:8px!important;padding:22px 14px;border:1px dashed #5c8247;border-radius:13px;background:#142019;color:#a5ef78!important;text-align:center;cursor:pointer}
+.apk-picker b{max-width:100%;overflow-wrap:anywhere;font-size:12px}
+.apk-picker small{color:#92a59a;font-size:10px;font-weight:500}
+.apk-picker input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.upload-submit{margin-top:2px}
+.upload-submit:disabled{opacity:.65;cursor:wait}
+.upload-note{display:flex;align-items:center;justify-content:center;gap:7px;margin:0!important;color:#8ea397!important;font-size:10px!important}
+.upload-note svg{color:#9af15d;flex:none}
+.upload-panel h2{margin:10px 0 0;font:600 17px 'Space Grotesk'}
+.upload-panel .download{margin-top:15px}
+@media(max-width:430px){.upload-form{padding:15px}.upload-fields{grid-template-columns:1fr}}
