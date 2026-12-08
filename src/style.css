@@ -283,3 +283,11 @@
 .notice-dialog .admin-actions{margin-top:16px}
 .notice-dialog .admin-actions button:first-child{background:#25332d;color:#e0eee4}
 .notice-dialog .admin-actions button:last-child{background:#7b3029;color:#fff0ed}
+
+
+/* Restorable app archive controls */
+.admin-restore-app{width:100%;margin-top:9px;padding:11px;border:1px solid #456b45;border-radius:9px;background:#17291c;color:#b7f58d;font-size:11px;font-weight:850;cursor:pointer}
+.admin-restore-app:disabled{opacity:.55;cursor:wait}
+.status-pill.removed{background:#3a3030;color:#e9b8b2}
+.admin-stats{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:560px){.admin-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.admin-stats>div:last-child{grid-column:auto}}
