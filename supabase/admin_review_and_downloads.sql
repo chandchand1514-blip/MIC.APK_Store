@@ -3,6 +3,9 @@
 
 alter table public.apps
   add column if not exists apk_size_bytes bigint,
+  add column if not exists apk_filename text,
+  add column if not exists submitted_by_email text,
+  add column if not exists submitted_by_name text,
   add column if not exists downloads bigint not null default 0,
   add column if not exists package_name text,
   add column if not exists version_code text,
