@@ -197,3 +197,13 @@
 .auth-diagnostic b{display:block;font-size:11px;letter-spacing:.3px}
 .auth-diagnostic p{margin:7px 0 10px;color:#e9d9b4;font-size:11px;line-height:1.55;overflow-wrap:anywhere}
 .auth-diagnostic button{border:1px solid #786943;border-radius:8px;background:#332b18;color:#ffe8b2;padding:7px 10px;font-size:10px;font-weight:700;cursor:pointer}
+
+/* Premium centered feedback popup for errors and confirmations */
+.notice-backdrop{position:fixed;inset:0;z-index:200;background:#020806c9;backdrop-filter:blur(7px);display:grid;place-items:center;padding:22px;animation:noticeFade .16s ease-out}
+.notice-dialog{width:min(100%,390px);padding:25px 22px 20px;border:1px solid #59483a;border-radius:20px;background:linear-gradient(150deg,#18211f,#0d1517);box-shadow:0 24px 90px #000b;text-align:center;animation:noticePop .2s ease-out}
+.notice-symbol{width:48px;height:48px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:#38251d;border:1px solid #986344;color:#ffbd91;font:800 25px 'Space Grotesk'}
+.notice-dialog h2{margin:0 0 9px;color:#f1f7f3;font:700 19px 'Space Grotesk'}
+.notice-dialog p{margin:0;color:#b8c5bd;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.notice-dialog>button{width:100%;margin-top:20px;padding:12px;border:0;border-radius:11px;background:#9af15d;color:#10180d;font-size:13px;font-weight:800;cursor:pointer}
+.notice-success{border-color:#416b3a}.notice-success .notice-symbol{background:#1b3420;border-color:#568d43;color:#a8f477}
+@keyframes noticeFade{from{opacity:0}to{opacity:1}}@keyframes noticePop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
