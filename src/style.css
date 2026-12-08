@@ -130,3 +130,18 @@
 .authsecure svg{color:#9af15d}
 .authback{margin-top:23px;border:0;background:none;color:#a7b8af;font-size:11px;cursor:pointer}
 @media(max-width:480px){.authpage{padding:20px 0 36px}.authcard{padding:29px 22px 24px;border-radius:18px}}
+
+
+/* Header: remove brand artwork, show account avatar at top-right */
+.top{display:flex;align-items:center;gap:12px}
+.top-title{font:700 15px 'Space Grotesk';letter-spacing:1px;color:#edf4f3;cursor:pointer}
+.top-title span{color:#9af15d}
+.profilebtn{margin-left:auto;width:38px;height:38px;border-radius:50%;padding:0;border:1px solid #557b43;background:#17251d;display:grid;place-items:center;overflow:hidden;cursor:pointer;box-shadow:0 0 0 3px #9af15d12}
+.profilebtn img{width:100%;height:100%;object-fit:cover}
+.profile-fallback{font-size:21px;color:#a9ef7b}
+.authbrand{display:none!important}
+.account-panel{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.account-avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #9af15d}
+.account-panel p{margin:0}
+.account-panel small{color:#91a69a;font-size:11px}
+@media(max-width:650px){.profilebtn{width:36px;height:36px}.top-title{font-size:13px}}
