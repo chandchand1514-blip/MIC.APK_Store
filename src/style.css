@@ -110,3 +110,23 @@
  .menu{top:50px;left:10px;}
  .detail-actions .detail-share{width:72px;}
 }
+
+
+/* Premium Google sign-in screen */
+.authpage{min-height:calc(100vh - 115px);display:grid;place-items:center;padding:34px 12px 52px}
+.authcard{width:min(100%,430px);padding:34px 30px 28px;border:1px solid #2b4038;border-radius:22px;background:linear-gradient(155deg,#14211e 0%,#0e1719 58%,#0b1216 100%);box-shadow:0 24px 80px #0008,inset 0 1px #ffffff0b;text-align:center}
+.authbrand{display:flex;justify-content:center;margin:0 auto 20px}
+.authbrand img{width:66px;height:66px;object-fit:contain}
+.auth-eyebrow{font-size:9px;letter-spacing:2px;color:#9aafa4;font-weight:800}
+.auth-eyebrow span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#9af15d;margin-right:8px;box-shadow:0 0 12px #9af15d}
+.authcard h1{font:700 clamp(29px,7vw,37px)/1.12 'Space Grotesk';letter-spacing:-1.5px;margin:17px 0 12px;color:#f1f7f3}
+.authcard h1 em{font-style:normal;color:#9af15d}
+.authcopy{max-width:310px;margin:0 auto 27px;color:#9baca4;font-size:12px;line-height:1.7}
+.googlebtn{width:100%;min-height:52px;border:1px solid #d6ddd9;border-radius:12px;background:#f7f8f7;color:#18211d;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 15px;font-size:13px;font-weight:800;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.googlebtn:hover{transform:translateY(-1px);box-shadow:0 8px 24px #0005}
+.googlebtn:disabled{opacity:.7;cursor:wait}
+.google-g{font:800 19px Arial,sans-serif;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 25% 48%,#fbbc05 48% 72%,#ea4335 72%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.authsecure{display:flex;align-items:center;justify-content:center;gap:7px;margin:19px 0 0;color:#8ea397;font-size:10px}
+.authsecure svg{color:#9af15d}
+.authback{margin-top:23px;border:0;background:none;color:#a7b8af;font-size:11px;cursor:pointer}
+@media(max-width:480px){.authpage{padding:20px 0 36px}.authcard{padding:29px 22px 24px;border-radius:18px}}
