@@ -16,6 +16,7 @@ create table if not exists public.apps (
 );
 
 alter table public.apps add column if not exists submitted_by uuid references auth.users(id) on delete set null;
+alter table public.apps add column if not exists screenshots jsonb not null default '[]'::jsonb;
 alter table public.apps enable row level security;
 
 drop policy if exists "Public can read approved apps" on public.apps;
@@ -34,7 +35,7 @@ with check (submitted_by = auth.uid() and status = 'pending');
 -- Keep it public so approved APK download links can be opened by visitors.
 update storage.buckets
 set public = true, file_size_limit = 52428800,
-    allowed_mime_types = array['application/vnd.android.package-archive','application/octet-stream']
+    allowed_mime_types = array['application/vnd.android.package-archive','application/octet-stream','image/jpeg','image/png','image/webp']
 where id = 'MIC APK STORE';
 
 drop policy if exists "Users can upload APKs to their own pending folder" on storage.objects;
@@ -43,7 +44,7 @@ on storage.objects for insert
 to authenticated
 with check (
   bucket_id = 'MIC APK STORE'
-  and (storage.foldername(name))[1] = 'pending'
+  and (storage.foldername(name))[1] in ('pending','screenshots')
   and (storage.foldername(name))[2] = auth.uid()::text
 );
 
