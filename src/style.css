@@ -189,3 +189,5 @@
 .screenshot-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px}
 .screenshot-gallery img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid #30433a;background:#0b1314}
 @media(max-width:430px){.screenshot-upload-grid,.screenshot-gallery{gap:6px}.screenshot-picker{min-height:94px}.screenshot-picker b{font-size:9px}}
+
+.account-avatar-fallback{display:grid;place-items:center;background:#1b3022;color:#9af15d;font:800 25px 'Space Grotesk';}
