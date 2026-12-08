@@ -11,7 +11,7 @@ const demo=[
 const cats=['All','Tools','Games','Productivity','Music & Audio','Education','Social','Entertainment'];
 export function Store(){
 const [apps,setApps]=useState(demo),[term,setTerm]=useState(''),[cat,setCat]=useState('All'),[selected,setSelected]=useState(null),[menu,setMenu]=useState(false),[page,setPage]=useState('home'),[notice,setNotice]=useState(''),[session,setSession]=useState(null),[authBusy,setAuthBusy]=useState(false),[uploadBusy,setUploadBusy]=useState(false),[apkFile,setApkFile]=useState(null),[screenshots,setScreenshots]=useState([null,null,null]),[appForm,setAppForm]=useState({name:'',developer:'',category:'Tools',version:'',description:''});
-useEffect(()=>{if(!supabase)return;supabase.auth.getSession().then(({data})=>setSession(data.session));const {data:{subscription}}=supabase.auth.onAuthStateChange((_event,next)=>setSession(next));return()=>subscription.unsubscribe();},[]);
+useEffect(()=>{if(!supabase)return;let alive=true;supabase.auth.getSession().then(({data,error})=>{if(!alive)return;if(!error){setSession(data.session);if(data.session)setPage('home');}});const {data:{subscription}}=supabase.auth.onAuthStateChange((event,next)=>{setSession(next);if(event==='SIGNED_IN'&&next)setPage('home');if(event==='SIGNED_OUT')setPage('home');});return()=>{alive=false;subscription.unsubscribe();};},[]);
 async function googleSignIn(){if(!supabase){setNotice('Google sign-in setup pending: add Supabase public keys.');return;}setAuthBusy(true);const {error}=await supabase.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin}});if(error){setNotice(error.message);setAuthBusy(false);}}
 async function signOut(){if(supabase)await supabase.auth.signOut();setPage('home');}
 async function submitApp(e){
