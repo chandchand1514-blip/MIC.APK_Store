@@ -122,6 +122,7 @@
 .authcard h1{font:700 clamp(29px,7vw,37px)/1.12 'Space Grotesk';letter-spacing:-1.5px;margin:17px 0 12px;color:#f1f7f3}
 .authcard h1 em{font-style:normal;color:#9af15d}
 .authcopy{max-width:310px;margin:0 auto 27px;color:#9baca4;font-size:12px;line-height:1.7}
+.google-auth-actions{display:grid;gap:10px;margin:0 auto}.google-signup-btn{background:#182a21;border-color:#496b4b;color:#e7f4e9}.google-signup-btn .google-g{background:none;color:#9af15d}
 .googlebtn{width:100%;min-height:52px;border:1px solid #d6ddd9;border-radius:12px;background:#f7f8f7;color:#18211d;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 15px;font-size:13px;font-weight:800;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .googlebtn:hover{transform:translateY(-1px);box-shadow:0 8px 24px #0005}
 .googlebtn:disabled{opacity:.7;cursor:wait}
