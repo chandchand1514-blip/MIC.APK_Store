@@ -15,16 +15,18 @@ async function googleSignIn(){if(!supabase){setNotice('Google sign-in setup pend
 async function signOut(){if(supabase)await supabase.auth.signOut();setPage('home');}
 function closeNotice(){setNotice('');}
 async function handleApkSelect(file){
-setApkFile(file||null);setApkAppName('');setApkExtractedIcon(null);setApkIconPreview('');setApkIconStatus('');
+setApkFile(file||null);setApkAppName('');setApkExtractedIcon(null);setApkIconPreview('');setApkIconStatus('');setAppForm(old=>({...old,version:''}));
 if(!file)return;
 if(!file.name.toLowerCase().endsWith('.apk')){setApkIconStatus('Please choose a valid APK file.');return;}
 setApkIconStatus('Reading APK launcher logo…');
 try{
 const parsed=await parseApkFile(file,{loadResources:true});
-const detectedName=String(parsed?.appName||'').trim();
-const detectedVersion=String(parsed?.versionName||'').trim();
+const detectedName=String(parsed?.appName||parsed?.label||parsed?.applicationLabel||'').trim();
+const detectedVersion=String(parsed?.versionName??parsed?.version_name??parsed?.manifest?.versionName??parsed?.manifest?.version_name??'').trim();
+const detectedVersionCode=String(parsed?.versionCode??parsed?.version_code??parsed?.manifest?.versionCode??'').trim();
+const versionToShow=detectedVersion||detectedVersionCode;
 if(detectedName){setApkAppName(detectedName);}
-setAppForm(old=>({...old,...(detectedName?{name:detectedName}:{}),version:detectedVersion}));
+setAppForm(old=>({...old,...(detectedName?{name:detectedName}:{}),version:versionToShow}));
 if(parsed?.iconBlob instanceof Blob&&parsed.iconBlob.size>0){
 setApkExtractedIcon(parsed.iconBlob);setApkIconPreview(URL.createObjectURL(parsed.iconBlob));setApkIconStatus('APK logo detected automatically.');
 }else{setApkIconStatus('APK logo not found. You can upload a manual logo above.');}
