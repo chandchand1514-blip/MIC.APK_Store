@@ -301,3 +301,12 @@
 .icon-upload-picker>span:not(.icon-upload-placeholder){flex:1;min-width:0}
 .icon-upload-picker small{line-height:1.35}
 .remove-app-logo{position:relative;z-index:2;flex:none;padding:7px 9px;border:1px solid #70413c;border-radius:8px;background:#291816;color:#ffb9b0;font-size:10px;font-weight:800;cursor:pointer}
+
+/* Compact horizontal APK upload row */
+.apk-picker{display:flex!important;flex-direction:row;align-items:center;justify-content:flex-start;gap:12px!important;min-height:74px;padding:10px 13px!important;text-align:left!important}
+.apk-picker .apk-logo-preview,.apk-upload-icon{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:11px;background:#0b130f;border:1px solid #405b43;padding:5px;object-fit:contain}
+.apk-picker .apk-upload-icon{color:#a5ef78}
+.apk-picker-copy{display:grid;gap:5px;min-width:0;flex:1}
+.apk-picker-copy b{font-size:12px;line-height:1.35;overflow-wrap:anywhere}
+.apk-picker-copy small{font-size:10px;line-height:1.35;text-align:left}
+.apk-picker input[type=file]{z-index:3}
