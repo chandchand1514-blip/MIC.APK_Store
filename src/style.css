@@ -167,7 +167,7 @@
 .upload-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .apk-picker{position:relative;display:grid!important;justify-items:center;gap:8px!important;padding:22px 14px;border:1px dashed #5c8247;border-radius:13px;background:#142019;color:#a5ef78!important;text-align:center;cursor:pointer}
 .apk-picker b{max-width:100%;overflow-wrap:anywhere;font-size:12px}
-.apk-picker small{color:#92a59a;font-size:10px;font-weight:500}
+.apk-picker small{color:#92a59a;font-size:10px;font-weight:500}.apk-logo-preview{width:64px;height:64px;object-fit:contain;border-radius:14px;background:#0b130f;border:1px solid #344b39;padding:5px}.apk-icon-status{font-size:10px;color:#a8c99b;max-width:100%;text-align:center;line-height:1.4}
 .apk-picker input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .upload-submit{margin-top:2px}
 .upload-submit:disabled{opacity:.65;cursor:wait}
