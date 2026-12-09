@@ -362,3 +362,9 @@
  .appcard{gap:10px;padding:11px}
  .appcard .appicon{width:49px;height:49px}
 }
+
+/* In-page APK download and native install states */
+.detail-actions .download:disabled{opacity:.82;cursor:wait}
+.download-spinner{width:15px;height:15px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;display:inline-block;animation:mic-apk-spin .75s linear infinite}
+.detail-actions .install-ready{background:linear-gradient(135deg,#159b63,#087849);border-color:#27bd7d;box-shadow:0 8px 22px rgba(12,155,94,.2)}
+@keyframes mic-apk-spin{to{transform:rotate(360deg)}}
